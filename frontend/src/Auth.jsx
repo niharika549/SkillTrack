@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './Auth.css'
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000/api/auth'
+const API_URL = 'https://skilltrack-backend-rw7v.onrender.com/api/auth'
 
 function Auth({ mode }) {
   const isLogin = mode === 'login'
