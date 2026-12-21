@@ -1,0 +1,155 @@
+
+.lesson-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 80% 10%, #29215a 0%, transparent 35%),
+    #090d1b;
+  color: #f5f5ff;
+  font-family: 'DM Sans', sans-serif;
+}
+
+.lesson-header {
+  min-height: 75px;
+  padding: 0 7%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #292f49;
+}
+
+.lesson-header a {
+  color: #b9a7ff;
+  text-decoration: none;
+}
+
+.lesson-header h2 {
+  font-family: 'Outfit', sans-serif;
+}
+
+.lesson-header span {
+  color: #aaaec7;
+}
+
+.lesson-container {
+  width: min(850px, 90%);
+  margin: 55px auto;
+}
+
+.lesson-label {
+  color: #a78bfa;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.lesson-container h1 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 38px;
+  margin: 12px 0;
+}
+
+.lesson-description {
+  color: #b1b6cf;
+  line-height: 1.8;
+  margin-bottom: 35px;
+}
+
+.lesson-content {
+  display: grid;
+  gap: 20px;
+}
+
+.lesson-section {
+  padding: 25px;
+  background: #141a2e;
+  border: 1px solid #292f49;
+  border-radius: 14px;
+}
+
+.lesson-section h2 {
+  font-family: 'Outfit', sans-serif;
+  font-size: 21px;
+  margin-top: 0;
+}
+
+.lesson-section p,
+.lesson-section li {
+  color: #b1b6cf;
+  line-height: 1.8;
+}
+
+.lesson-section li {
+  margin-bottom: 8px;
+}
+
+.lesson-section pre {
+  padding: 18px;
+  background: #090d1b;
+  border: 1px solid #303650;
+  border-radius: 9px;
+  color: #c4b5fd;
+  overflow-x: auto;
+  line-height: 1.7;
+}
+
+.output-box {
+  margin-top: 15px;
+  padding: 15px;
+  background: #10271f;
+  border-radius: 9px;
+}
+
+.output-box strong {
+  color: #86d9ae;
+}
+
+.output-box pre {
+  color: #b8e8ce;
+  margin-bottom: 0;
+}
+
+.lesson-bottom {
+  margin-top: 30px;
+  padding: 25px;
+  background: #191f35;
+  border: 1px solid #353052;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.lesson-bottom p {
+  color: #b1b6cf;
+}
+
+.lesson-bottom button {
+  margin-top: 10px;
+  padding: 13px 23px;
+  border: none;
+  border-radius: 8px;
+  background: #7056d9;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.lesson-bottom button:hover {
+  background: #8068e8;
+}
+
+@media (max-width: 600px) {
+  .lesson-header {
+    padding: 0 5%;
+  }
+
+  .lesson-header span {
+    display: none;
+  }
+
+  .lesson-container h1 {
+    font-size: 29px;
+  }
+
+  .lesson-section {
+    padding: 18px;
+  }
+}
