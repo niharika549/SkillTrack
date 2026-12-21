@@ -3,7 +3,7 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import './Auth.css'
 
-const API_URL = 'http://127.0.0.1:8000/api/auth'
+const API_URL = import.meta.env.VITE_API_URL || 'http://127.0.0.1:8000/api/auth'
 
 function Auth({ mode }) {
   const isLogin = mode === 'login'
@@ -22,10 +22,9 @@ function Auth({ mode }) {
 
     try {
       let response
+      const username = email.trim().toLowerCase().split('@')[0]
 
       if (isLogin) {
-        const username = email.trim().toLowerCase().split('@')[0]
-
         response = await fetch(`${API_URL}/login/`, {
           method: 'POST',
           headers: {
@@ -37,8 +36,6 @@ function Auth({ mode }) {
           }),
         })
       } else {
-        const username = email.trim().toLowerCase().split('@')[0]
-
         response = await fetch(`${API_URL}/register/`, {
           method: 'POST',
           headers: {
@@ -69,7 +66,6 @@ function Auth({ mode }) {
         localStorage.setItem('refreshToken', data.refresh)
 
         setNotice('Login successful! Welcome to SkillTrack.')
-
         navigate('/dashboard')
       } else {
         setNotice('Account created successfully! Please log in.')
